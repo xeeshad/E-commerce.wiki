@@ -15,6 +15,14 @@ Action	Allocated team member(s)	deadline
 Action-1	MJ	03/10/2019
 Action-2	JS,AZ	3/10/2019
 
+Decisions#
+
+[which programming language we will use in our project? Ans.PHP.]
+[who will work on the documentation tools and coding standard?]
+[who will do the meeting minutes?]
+[who will upload meeting minutes in wiki?]
+
+
 
 
 
