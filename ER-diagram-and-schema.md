@@ -1,1 +1,0 @@
-![ER diagram and schema](https://drive.google.com/drive/u/0/folders/1omlvXejHIHffm07OZh17Ezj0ADP2jlYV)
